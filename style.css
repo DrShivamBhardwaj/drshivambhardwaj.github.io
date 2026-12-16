@@ -10,3 +10,16 @@ details{border-top:1px solid var(--line);padding:20px 0}summary{list-style:none;
 @media(max-width:740px){.wrap{width:89%}.hero,.split,.projects,.lessons{grid-template-columns:1fr;gap:30px}.hero{padding:38px 0 22px;gap:16px}.art{width:min(98%,395px);margin:auto}.intro p{max-width:none;margin:12px 0 20px}.role{font-size:17px}h1{font-size:clamp(60px,15vw,86px);margin:20px 0}.profile{font-size:14px}.profiles{justify-content:flex-start;gap:12px 21px;font-size:14px;padding-block:25px}.buttons{gap:9px}.brand img{width:34px;height:34px}.brand{font-size:18px;gap:8px}.icon{height:36px;width:36px}section{padding:60px 0}.lead{font-size:18px}.title,.sub{align-items:flex-start;flex-direction:column;gap:5px}.title{margin-bottom:21px}.title h2{margin-bottom:5px}.sub{margin-top:36px}.filters{gap:12px}.tabs{gap:1px}.tabs button{padding:8px 10px;font-size:13px}.search,.search input{width:100%}.paper{grid-template-columns:1fr;gap:11px;padding:20px 0}.paper .tools{grid-column:1}.paper h3{font-size:20px}h2{margin-bottom:27px}h3,summary{font-size:22px}.lab,#notes{padding:20px}#lessonlist{display:flex;overflow:auto}#lessonlist button{white-space:nowrap;padding:12px}.lessons{margin-top:15px;gap:18px}#directory{gap:0 16px;font-size:14px}.coord{bottom:7%}footer{font-size:12px}.bar{gap:4px}}
 @media(max-width:365px){.primary,.secondary{font-size:13px;padding:11px}.role{font-size:15px}.brand{font-size:16px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+
+#profiles{margin-top:44px;scroll-margin-top:15px}
+#profile-filter{display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin-bottom:20px}
+#profile-filter button{border:1px solid var(--line);border-radius:24px;padding:7px 16px;font-size:14px}
+#profile-filter button[aria-pressed=true]{background:var(--ink);color:var(--paper)}
+#profile-count{color:var(--muted);margin-left:auto;font-size:14px}
+#directory{grid-template-columns:repeat(3,minmax(0,1fr))}
+#directory a{padding:18px 4px;gap:8px;overflow-wrap:anywhere}
+#directory a:hover{background:var(--tint);text-decoration:none}
+.profile-id,.profile-purpose{display:block;font-size:14px;font-weight:400;color:var(--muted)}
+.profile-id{color:var(--ink);margin:4px 0}
+@media(max-width:890px){#directory{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:560px){#directory{grid-template-columns:1fr}#profile-filter button{padding:6px 11px}#profile-count{margin-left:0}}

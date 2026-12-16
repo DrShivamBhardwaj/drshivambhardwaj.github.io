@@ -3,7 +3,110 @@ const links=[
 ['ORCID','https://orcid.org/0009-0005-4554-7397'],['Google Scholar','https://scholar.google.com/citations?user=hEaEqPQAAAAJ'],['ResearchGate','https://www.researchgate.net/profile/Shivam-Bhardwaj-31'],['GitHub','https://github.com/DrShivamBhardwaj'],['LinkedIn','https://www.linkedin.com/in/shivam-bhardwaj-68873b184/'],['Scopus','https://www.scopus.com/authid/detail.uri?authorId=59680436700'],["Web of Science", "https://www.webofscience.com/wos/author/record/RTO-0013-2026"], ["VIDWAN", "https://vidwan.inflibnet.ac.in/profile/756432"], ["OSF", "https://osf.io/pb65q/"], ["IEEE Collabratec", "https://ieee-collabratec.ieee.org/app/p/ShivamBhardwaj1166956"], ["Academia.edu", "https://independent.academia.edu/ShivamBhardwaj237"], ["Figshare", "https://figshare.com/authors/Shivam_Bhardwaj/26661406"], ["Semantic Scholar \u00b7 author record", "https://www.semanticscholar.org/author/Shivam-Bhardwaj/2358250504"], ["Zenodo \u00b7 ORCID search", "https://zenodo.org/search?q=%220009-0005-4554-7397%22"],['YouTube','https://www.youtube.com/@TechTrends1'],['Instagram','https://www.instagram.com/prayagibhaiya/'],['Facebook','https://www.facebook.com/00shivambhardwaj/'],['UIM · MCA','https://www.united.ac.in/uim/academics.html#dept-mca']]
 const external=([name,url])=>'<a href="'+url+'">'+name+' <span aria-hidden="true">↗</span></a>'
 $('quick').insertAdjacentHTML('beforeend',links.slice(0,5).map(external).join(''))
-$('directory').innerHTML=links.map(external).join('')
+const profileDetails = [
+ [
+  "Research",
+  "0009-0005-4554-7397",
+  "Research identity and publications"
+ ],
+ [
+  "Research",
+  "hEaEqPQAAAAJ",
+  "Citations and publication history"
+ ],
+ [
+  "Research",
+  "Shivam-Bhardwaj-31",
+  "Research updates and collaboration"
+ ],
+ [
+  "Code & data",
+  "DrShivamBhardwaj",
+  "Source code and simulations"
+ ],
+ [
+  "Community",
+  "shivam-bhardwaj-68873b184",
+  "Professional updates and invitations"
+ ],
+ [
+  "Research",
+  "59680436700",
+  "Scopus author record"
+ ],
+ [
+  "Research",
+  "RTO-0013-2026",
+  "Web of Science ResearcherID"
+ ],
+ [
+  "Research",
+  "756432",
+  "Indian academic expert directory"
+ ],
+ [
+  "Code & data",
+  "pb65q",
+  "Open Science Framework profile"
+ ],
+ [
+  "Community",
+  "ShivamBhardwaj1166956",
+  "IEEE professional network"
+ ],
+ [
+  "Research",
+  "ShivamBhardwaj237",
+  "Academic networking and biography"
+ ],
+ [
+  "Code & data",
+  "26661406",
+  "Research data profile"
+ ],
+ [
+  "Research",
+  "2358250504",
+  "Author record. Check individual papers for namesakes."
+ ],
+ [
+  "Code & data",
+  "ORCID search",
+  "Find deposits by ORCID. Results may be empty."
+ ],
+ [
+  "Community",
+  "@TechTrends1",
+  "Lectures and worked examples"
+ ],
+ [
+  "Community",
+  "@prayagibhaiya",
+  "Instagram profile"
+ ],
+ [
+  "Community",
+  "00shivambhardwaj",
+  "Facebook profile"
+ ],
+ [
+  "Community",
+  "UIM · Prayagraj",
+  "Department of Computer Application"
+ ]
+]
+function showProfiles(group){
+  const selected=links.flatMap(([name,url],i)=>{
+    const [category,id,purpose]=profileDetails[i]
+    if(group!=='All' && category!==group)return []
+    return ['<a href="'+url+'"><span><strong>'+name.split(' · ')[0]+'</strong><span class="profile-id">'+id+'</span><span class="profile-purpose">'+purpose+'</span></span><span aria-hidden="true">↗</span></a>']
+  })
+  $('directory').innerHTML=selected.join('')
+  $('profile-count').textContent=selected.length+' links'
+  all('#profile-filter button').forEach(b=>b.setAttribute('aria-pressed',b.textContent===group))
+}
+$('profile-filter').onclick=e=>{if(e.target.tagName==='BUTTON')showProfiles(e.target.textContent)}
+showProfiles('All')
 function theme(on){document.documentElement.classList.toggle('dark',on);$('theme').setAttribute('aria-pressed',on);$('theme').innerHTML=on?'<svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v3m0 14v3M2 12h3m14 0h3M5 5l2 2m10 10 2 2M5 19l2-2M17 7l2-2"/></svg>':'<svg viewBox="0 0 24 24"><path d="M20.5 14A9 9 0 0 1 10 3.5 9 9 0 1 0 20.5 14Z"/></svg>'}
 try{theme(localStorage.skin==='dark')}catch{}
 $('theme').onclick=()=>{theme(!document.documentElement.classList.contains('dark'));try{localStorage.skin=document.documentElement.classList.contains('dark')?'dark':'light'}catch{}}
