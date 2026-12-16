@@ -37,22 +37,22 @@ const profileDetails = [
  [
   "Research",
   "RTO-0013-2026",
-  "Web of Science ResearcherID"
+  "ResearcherID and publication list"
  ],
  [
   "Research",
   "756432",
-  "Indian academic expert directory"
+  "Publications, teaching appointment and degrees"
  ],
  [
   "Code & data",
   "pb65q",
-  "Open Science Framework profile"
+  "ORCID, education and employment"
  ],
  [
   "Community",
   "ShivamBhardwaj1166956",
-  "IEEE professional network"
+  "Research interests and professional network"
  ],
  [
   "Research",
@@ -62,7 +62,7 @@ const profileDetails = [
  [
   "Code & data",
   "26661406",
-  "Research data profile"
+  "Research biography and institutional affiliation"
  ],
  [
   "Research",
