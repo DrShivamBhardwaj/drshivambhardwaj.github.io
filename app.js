@@ -191,6 +191,7 @@ const record=[
 'Design application 495116-001 · AI-based location identification ring, filed 18 March 2026.',
 'Copyright registration L-158430/2024 · AI in Special Education: Enhancing Learning for Students with Disabilities.']],
 ['Awards and certifications',[
+'Training of Trainers (ToT) certification · Institute of Secretariat Training and Management (ISTM), Government of India, and CBSE Training Unit, 16–17 November 2024.',
 'NPTEL · SPOC Certificate of Appreciation, January–April 2026. I represented United Institute of Management at IIT Kanpur to receive its Active Local Chapter Award.',
 'Google · Certified Educator Level 1 and Gemini Certified Educator.',
 'NPTEL · Introduction to Internet of Things (2023), Introduction to Industry 4.0 and Industrial Internet of Things (2023), Computer Networks and Internet Protocol (2024), Big Data (2024).',
@@ -199,8 +200,7 @@ const record=[
 'Workshop facilitator · Digital Education, Police Modern School, Prayagraj.',
 'Guest lecture · Big Data at a Glance, Computer Society of India, Allahabad chapter.',
 'Faculty development participant · Applied AI: Practical Implementations, Microsoft India and SAP India with AICTE and Edunet Foundation, 3–7 February 2025.',
-'Faculty development participant · Enhancing Network Performance with AI and Machine Learning, IILM University, Gurugram, 6–11 January 2025.',
-'Training of Trainers · ISTM and CBSE, 16–17 November 2024.']],
+'Faculty development participant · Enhancing Network Performance with AI and Machine Learning, IILM University, Gurugram, 6–11 January 2025.']],
 ['Academic service',[
 'Session chair · International Conference on IoT, Communication and Automation Technology (ICICAT), Gorakhpur, 23–24 November 2024.',
 'Reviewer · International Conference on Innovative Sustainable Computational Technologies (CISCT), Dehradun, 27–28 December 2024.']]
