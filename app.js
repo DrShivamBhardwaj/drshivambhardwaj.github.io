@@ -52,7 +52,7 @@ const profileDetails = [
  [
   "Community",
   "ShivamBhardwaj1166956",
-  "Research interests and professional network"
+  "IEEE professional network. Sign-in required."
  ],
  [
   "Research",
@@ -196,6 +196,10 @@ const record=[
 'Google · Certified Educator Level 1 and Gemini Certified Educator.',
 'NPTEL · Introduction to Internet of Things (2023), Introduction to Industry 4.0 and Industrial Internet of Things (2023), Computer Networks and Internet Protocol (2024), Big Data (2024).',
 'NIELIT · O Level (2020), Course on Computer Concepts (2018) and an advanced course on Ethereum and blockchain applications (2025).']],
+['CBSE teacher training',[
+'As a Resource Person for the CBSE Centre of Excellence, Prayagraj, I delivered 13 programmes over 16 training days between May 2024 and December 2026.',
+'I taught seven one-day programmes on using AI in classrooms and three two-day Python courses for senior secondary computer science teachers. I also led one-day sessions on basic Python, cyber safety and stress management.',
+'<a href="Shivam_Bhardwaj_CV.pdf#page=4">View training dates in my CV (PDF)</a>']],
 ['Workshops and invited lectures',[
 'Workshop facilitator · Digital Education, Police Modern School, Prayagraj.',
 'Guest lecture · Big Data at a Glance, Computer Society of India, Allahabad chapter.',
